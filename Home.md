@@ -16,6 +16,11 @@ Documentation of the API routes used to make requests to the database.
 SQLite3 database schema.
 
 ***
+[WIREFRAMES](https://github.com/jcgilb/capstone-api-project/wiki/Wireframes)
+
+A visual map of where different features are located throughout the site. 
+
+***
 [FEATURE LIST](https://github.com/jcgilb/capstone-api-project/wiki/Feature-List)
 
 List of the app's functional features. 
